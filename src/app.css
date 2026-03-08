@@ -1,0 +1,90 @@
+/* For God so loved the world that he gave his only begotten Son, that whoever believes in him should not perish but have eternal life. - John 3:16 */
+
+:root {
+	--color-gold-chirho: #d4a843;
+	--color-gold-light-chirho: #f0d78c;
+	--color-gold-dark-chirho: #a67c2e;
+	--color-deep-purple-chirho: #1a0a2e;
+	--color-royal-purple-chirho: #2d1b4e;
+	--color-midnight-chirho: #0d0618;
+	--color-cream-chirho: #faf5e8;
+	--color-white-chirho: #ffffff;
+	--color-text-chirho: #2c1810;
+	--color-text-light-chirho: #e8d5b7;
+	--color-crimson-chirho: #8b1a1a;
+	--color-crimson-light-chirho: #c0392b;
+
+	--font-heading-chirho: 'Cinzel', serif;
+	--font-body-chirho: 'EB Garamond', serif;
+
+	--max-width-chirho: 900px;
+	--spacing-chirho: 1.5rem;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-body-chirho);
+	font-size: 1.15rem;
+	line-height: 1.75;
+	color: var(--color-text-chirho);
+	background: var(--color-cream-chirho);
+	min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: var(--font-heading-chirho);
+	line-height: 1.3;
+	color: var(--color-deep-purple-chirho);
+}
+
+a {
+	color: var(--color-crimson-chirho);
+	text-decoration: none;
+	transition: color 0.3s ease;
+}
+
+a:hover {
+	color: var(--color-gold-dark-chirho);
+}
+
+a:focus-visible {
+	outline: 2px solid var(--color-gold-chirho);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+::selection {
+	background: var(--color-gold-chirho);
+	color: var(--color-deep-purple-chirho);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: var(--color-cream-chirho);
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--color-gold-dark-chirho);
+	border-radius: 4px;
+}
